@@ -1,0 +1,15 @@
+Luna is made of other people's work. Thank you!
+
+Comes with Islet Luna:
+- sherpa-onnx and the wake word model "zipformer-zh-en-3M" (k2-fsa): Apache License 2.0
+- ONNX Runtime (Microsoft): MIT License
+- Silero VAD (Silero Team): MIT License
+- Microsoft Visual C++ Runtime
+
+Downloaded from the pages of their makers by "Get Luna":
+- Ollama (github.com/ollama/ollama): MIT License
+- Qwen3.5 9B (Alibaba Cloud, through ollama.com): Apache License 2.0
+- Parakeet TDT 0.6B v3 (NVIDIA, huggingface.co/csukuangfj): CC BY 4.0
+- Kokoro multi-lang v1.0 (hexgrad, huggingface.co/csukuangfj): Apache License 2.0
+- KittenTTS mini 0.8 (KittenML, huggingface.co/csukuangfj2): Apache License 2.0
+- Supertonic 3 (Supertone, huggingface.co/csukuangfj2): see the license file that comes with it
