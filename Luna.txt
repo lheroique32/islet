@@ -1,0 +1,102 @@
+ISLET LUNA
+A small notch at the top of your screen for Windows 10 and 11, with Luna:
+a voice assistant with an AI that runs on your own PC.
+
+YOU NEED
+- An NVIDIA graphics card with 8 GB of memory or more, with a driver that
+  is not too old. Luna's AI uses about 6 GB while she is awake.
+- About 12 GB of free space on the drive where you install it.
+- A microphone. Headphones are best.
+
+INSTALL
+1. Open "Islet Luna setup.exe". It asks for a folder: choose one on a
+   drive with enough space, because Luna's files go there too.
+2. Windows may say "Windows protected your PC". That is because the app
+   is not signed (a signature costs money). Click "More info", then
+   "Run anyway". Only do that if you got the file from your friend.
+3. It installs for you only and does not need administrator rights.
+
+GET LUNA (a download of 9.6 GB, once)
+1. Point at the top middle of your screen: the notch opens.
+2. Settings (the last button in the row at the top) > Voice > Get Luna >
+   Download. You can close the notch meanwhile. If the connection breaks
+   or you restart the PC, it goes on from where it was: click "Go on".
+3. When "Get Luna" is gone, she is complete. Switch on "Listen for Hey
+   Luna" and choose your microphone.
+4. Choose "Luna's voice" (click one to hear it). It is off at first, then
+   she only writes her answers. Choose her "Character" below that.
+5. Say "Hey Luna", then what you want: "what is a cow?", "open Discord",
+   "pause the music", "remind me in ten minutes to check the oven".
+   The first answer takes a few seconds longer, while the AI loads.
+
+SEARCH THE WEB (optional, free)
+Luna knows a lot, but not what is new. With "Search the web" she looks
+things up. You need your own free key:
+1. Settings > Voice > Search the web: on.
+2. "Get a free key" opens tavily.com. Sign up there (no card needed) and
+   copy the key. It starts with tvly-
+3. Paste it in Settings > Voice > Search key, then Save. Do not share it.
+
+USE
+- Pages: music, lyrics, app volumes, tasks, calendar, weather, settings.
+- Ctrl + Alt + N opens or closes the notch. Ctrl + Alt + T adds a task.
+- It looks like your friend's. Change that in Settings > Looks and Notch.
+  Your city for the weather is in Settings > Calendar.
+- "Start with Windows" is in Settings > Notch.
+- Over a fullscreen game it gets out of the way by itself, and the AI
+  leaves the graphics card to the game.
+- Quit: right-click the Islet icon near the clock, "Quit Islet".
+
+LOUDER THAN WINDOWS ALLOWS
+On the volume page, drag an app past the little mark: up to three times
+as loud. It works for Windows 10 (version 2004) or newer. The sound comes
+about 0.05 seconds later then, so leave it off for fast games. A program
+that records only that app hears almost nothing meanwhile.
+
+UPDATES
+Islet looks for new versions by itself and shows a dot on the settings
+button. Settings > Notch > New version > Update: it installs itself and is
+back a moment later. You never need the website again.
+
+SHARE FILES (off until you switch it on, Settings > Share)
+Works with the free LocalSend app on phones and other computers on the
+same Wi-Fi. Windows asks once about the network: allow private networks.
+
+SIGN-IN CODES FROM GMAIL (optional, Settings > Codes)
+Islet can show sign-in codes that arrive by mail. Google only allows
+that with a free project of your own. Skip this if you do not need it.
+1. console.cloud.google.com/projectcreate : name it Islet, Create.
+2. console.cloud.google.com/apis/library/gmail.googleapis.com : Enable.
+3. console.cloud.google.com/auth/overview : Get started, app name
+   Islet, your email, Audience "External". Then Audience: Publish app.
+4. Clients: Create client, type "Desktop app", then Download JSON.
+   Leave that file in Downloads.
+5. In Islet: Settings > Codes > Add Gmail account. Google warns that it
+   has not verified the app, because the project is your own: Advanced,
+   Go to Islet, and tick the box for reading mail.
+
+WHAT GOES ONLINE
+No account and no tracking. What you say, Luna's AI and what she remembers
+stay on your PC. Online go: the download above, the thing you ask about
+when she looks it up (Wikipedia, or Tavily with your key), lyrics (song
+and artist, while the lyrics page is open), the weather for the city you
+chose (Open-Meteo.com), new versions of itself (GitHub), and new Gmail if you
+added an account.
+
+READING A PICTURE OF A TIMETABLE
+The calendar can read dates from a picture you give it. That uses the
+text recognition built into Windows, on your own PC.
+
+REMOVE
+Windows Settings > Apps > Islet Luna > Uninstall.
+That also removes Luna's big files. If you saved a search key or added
+Gmail, remove those first in Settings, or delete the entries that start
+with "Islet Luna" in Control Panel > Credential Manager.
+
+IF SOMETHING DOES NOT WORK
+- "islet-voice.exe is missing": a virus scanner may have removed it. Allow
+  it there and install again.
+- Answers are very slow: update the NVIDIA driver, and close games and
+  other programs that use the graphics card.
+- She does not hear you: choose your microphone in Settings > Voice, and
+  look in Windows Settings > Privacy > Microphone if apps may use it.
