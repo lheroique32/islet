@@ -49,7 +49,8 @@ USE
 
 LOUDER THAN WINDOWS ALLOWS
 On the volume page, drag an app past the little mark: up to three times
-as loud. It works for Windows 10 (version 2004) or newer. The sound comes
+as loud. It works for Windows 10 (version 2004) or newer. The first time
+Islet adjusts to your speakers: two seconds without sound. The sound comes
 about 0.05 seconds later then, so leave it off for fast games. A program
 that records only that app hears almost nothing meanwhile.
 
