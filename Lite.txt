@@ -1,0 +1,60 @@
+ISLET LITE
+A small notch at the top of your screen for Windows 10 and 11.
+This version has no AI, no voice and does not use the microphone.
+
+INSTALL
+1. Open "Islet Lite setup.exe".
+2. Windows may say "Windows protected your PC". That is because the app
+   is not signed (a signature costs money). Click "More info", then
+   "Run anyway". Only do that if you got the file from your friend.
+3. It installs for you only and does not need administrator rights.
+
+USE
+- Point at the top middle of your screen: the notch opens.
+- Pages: music, lyrics, app volumes, tasks, calendar, weather, settings.
+- Ctrl + Alt + N opens or closes it. Ctrl + Alt + T adds a task.
+- Settings: the last button in the row at the top. There you choose the
+  size, colours, your city for the weather, and "Start with Windows".
+- Over a fullscreen game or video it gets out of the way by itself.
+- Quit: right-click the Islet icon near the clock, "Quit Islet".
+
+LOUDER THAN WINDOWS ALLOWS
+On the volume page, drag an app past the little mark: up to three times
+as loud. It works for Windows 10 (version 2004) or newer. The sound comes
+about 0.05 seconds later then, so leave it off for fast games. A program
+that records only that app hears almost nothing meanwhile.
+
+UPDATES
+Islet looks for new versions by itself and shows a dot on the settings
+button. Settings > Notch > New version > Update: it installs itself and is
+back a moment later. You never need the website again.
+
+SHARE FILES (off until you switch it on, Settings > Share)
+Works with the free LocalSend app on phones and other computers on the
+same Wi-Fi. Windows asks once about the network: allow private networks.
+
+SIGN-IN CODES FROM GMAIL (optional, Settings > Codes)
+Islet can show sign-in codes that arrive by mail. Google only allows
+that with a free project of your own. Skip this if you do not need it.
+1. console.cloud.google.com/projectcreate : name it Islet, Create.
+2. console.cloud.google.com/apis/library/gmail.googleapis.com : Enable.
+3. console.cloud.google.com/auth/overview : Get started, app name
+   Islet, your email, Audience "External". Then Audience: Publish app.
+4. Clients: Create client, type "Desktop app", then Download JSON.
+   Leave that file in Downloads.
+5. In Islet: Settings > Codes > Add Gmail account. Google warns that it
+   has not verified the app, because the project is your own: Advanced,
+   Go to Islet, and tick the box for reading mail.
+
+WHAT GOES ONLINE
+No account and no tracking. Islet only asks for lyrics (song and artist,
+while the lyrics page is open), the weather for the city you chose
+(Open-Meteo.com), new versions of itself (GitHub), and new Gmail if you
+added an account.
+
+READING A PICTURE OF A TIMETABLE
+The calendar can read dates from a picture you give it. That uses the
+text recognition built into Windows, on your own PC.
+
+REMOVE
+Windows Settings > Apps > Islet Lite > Uninstall.
