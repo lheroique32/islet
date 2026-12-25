@@ -1,7 +1,7 @@
 Luna is made of other people's work. Thank you!
 
 Comes with Islet Luna:
-- sherpa-onnx and the wake word model "zipformer-zh-en-3M" (k2-fsa): Apache License 2.0
+- sherpa-onnx and the wake word model "zipformer-zh-en-3M" with its word list (k2-fsa): Apache License 2.0
 - ONNX Runtime (Microsoft): MIT License
 - Silero VAD (Silero Team): MIT License
 - Microsoft Visual C++ Runtime
