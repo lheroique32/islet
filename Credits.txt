@@ -13,3 +13,11 @@ Downloaded from the pages of their makers by "Get Luna":
 - Kokoro multi-lang v1.0 (hexgrad, huggingface.co/csukuangfj): Apache License 2.0
 - KittenTTS mini 0.8 (KittenML, huggingface.co/csukuangfj2): Apache License 2.0
 - Supertonic 3 (Supertone, huggingface.co/csukuangfj2): see the license file that comes with it
+
+Downloaded from the pages of their makers by "Get the voice changer":
+- Applio (github.com/IAHispano/Applio), with its models ContentVec and RMVPE: MIT License. Its terms of use are in
+  changer\applio\TERMS_OF_USE.md: only use voices you have the right to use, and never to deceive or harm somebody
+- Python 3.12 (python.org, built by Astral): PSF License
+- PyTorch with NVIDIA CUDA (pytorch.org): BSD License and the NVIDIA EULA
+- FAISS (Meta), Transformers (Hugging Face), librosa, NumPy, SciPy and other Python packages: each has its license in
+  changer\engine\python\Lib\site-packages
