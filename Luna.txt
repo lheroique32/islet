@@ -36,6 +36,24 @@ phrase, like "Wake up, Jarvis". Click Save: she listens for it at once.
 Use the letters A to Z. If she does not hear an unusual name, write the
 phrase the way it sounds ("Hey Meekoo"). Two or three words work best.
 
+YOUR OWN VOICES (optional)
+She can speak with voices other people made: "RVC" voice models. They are
+a .zip, or a .pth file with an .index file.
+1. Settings > Voice > "+ Add a voice", then choose the .zip. Or choose the
+   .pth and the .index together (hold Ctrl).
+2. The first time, "Get the voice changer" appears below: Download. It is
+   3.6 GB, and needs 10 GB free while it unpacks and 6 GB later. You need
+   an Nvidia graphics card (RTX 20 or newer, or GTX 16).
+3. Now she says a sentence with it. The first time that takes a minute or
+   two. Give it a name below.
+4. "Speaks like" is the voice it is made from: it decides the accent and
+   how fast she talks. For a man's voice take Michael or George. Still too
+   deep or too squeaky? Move "Pitch".
+After the PC starts, and after a game, she speaks with the voice below it
+until the added one is loaded.
+Only take voices from people you trust, and only use voices you are
+allowed to use. Never use one to trick somebody.
+
 SEARCH THE WEB (optional, free)
 Luna knows a lot, but not what is new. With "Search the web" she looks
 things up. You need your own free key:
@@ -100,7 +118,8 @@ text recognition built into Windows, on your own PC.
 
 REMOVE
 Windows Settings > Apps > Islet Luna > Uninstall.
-That also removes Luna's big files. If you saved a search key or added
+That also removes Luna's big files, but not the voices you added. Remove
+those first in Settings > Voice, if you want. If you saved a search key or added
 Gmail, remove those first in Settings, or delete the entries that start
 with "Islet Luna" in Control Panel > Credential Manager.
 
@@ -109,5 +128,7 @@ IF SOMETHING DOES NOT WORK
   it there and install again.
 - Answers are very slow: update the NVIDIA driver, and close games and
   other programs that use the graphics card.
+- An added voice does not work: she says so in Settings > Voice, and why is
+  in the file voice\changer\log.txt in Islet's folder.
 - She does not hear you: choose your microphone in Settings > Voice, and
   look in Windows Settings > Privacy > Microphone if apps may use it.
