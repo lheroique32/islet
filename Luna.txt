@@ -29,6 +29,13 @@ GET LUNA (a download of 9.6 GB, once)
    "pause the music", "remind me in ten minutes to check the oven".
    The first answer takes a few seconds longer, while the AI loads.
 
+ANOTHER NAME, ANOTHER PHRASE (optional)
+Settings > Voice > Name: call her what you like. "Hey Luna" becomes
+"Hey" and the new name. Under "Wake phrase" you can type any other
+phrase, like "Wake up, Jarvis". Click Save: she listens for it at once.
+Use the letters A to Z. If she does not hear an unusual name, write the
+phrase the way it sounds ("Hey Meekoo"). Two or three words work best.
+
 SEARCH THE WEB (optional, free)
 Luna knows a lot, but not what is new. With "Search the web" she looks
 things up. You need your own free key:
@@ -58,6 +65,9 @@ UPDATES
 Islet looks for new versions by itself and shows a dot on the settings
 button. Settings > Notch > New version > Update: it installs itself and is
 back a moment later. You never need the website again.
+Only version 0.12 cannot do that yet: open the new setup once yourself.
+When it says that an older version is installed, choose "Do not
+uninstall". The other choice removes Luna's 9.6 GB of files.
 
 SHARE FILES (off until you switch it on, Settings > Share)
 Works with the free LocalSend app on phones and other computers on the
